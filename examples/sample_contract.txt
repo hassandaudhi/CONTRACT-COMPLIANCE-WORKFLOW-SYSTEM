@@ -1,0 +1,86 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into as of January 15, 2025,
+between Apex Solutions Inc., a Delaware corporation with its principal place of business
+at 1200 Market Street, San Francisco, CA 94102 ("Service Provider"), and GlobalTech
+Enterprises Ltd., a United Kingdom company registered at 88 Bishopsgate, London EC2N 4AT
+("Client").
+
+1. SCOPE OF SERVICES
+
+Service Provider agrees to provide software development, consulting, and related
+professional services as described in individual Statements of Work ("SOW") executed
+under this Agreement. Service Provider shall have full discretion to determine the
+manner, method, and means of performing the services, including the right to assign any
+work to subcontractors at its sole discretion without prior notice to or consent from Client.
+
+2. INTELLECTUAL PROPERTY
+
+All work product, inventions, software, code, documentation, designs, and derivative
+works created by Service Provider under this Agreement, whether or not created using
+Client's resources or data, shall be exclusively owned by Service Provider. Client
+receives only a limited, non-exclusive, non-transferable license to use such deliverables
+solely for its internal business operations. Service Provider retains all rights to
+commercialize, sublicense, or otherwise exploit any work product, including any
+modifications or improvements Client may suggest or contribute.
+
+3. FEES AND PAYMENT
+
+Client shall pay Service Provider's invoices within seven (7) days of receipt. Any
+invoice unpaid after seven (7) days shall accrue interest at the rate of five percent
+(5%) per month (60% per annum), compounded monthly. Service Provider may, at its sole
+discretion, suspend all services immediately upon any late payment without liability
+to Client. Client agrees to reimburse all collection costs, legal fees, and expenses
+incurred by Service Provider in recovering overdue amounts, regardless of outcome.
+
+4. TERM AND TERMINATION
+
+This Agreement commences on the Effective Date and continues for three (3) years,
+automatically renewing for successive one-year terms unless terminated. Service Provider
+may terminate this Agreement or any SOW at any time, for any reason or no reason, upon
+twenty-four (24) hours written notice to Client. Client may only terminate this Agreement
+for Service Provider's material breach, provided that Client gives Service Provider sixty
+(60) days written notice and Service Provider fails to cure such breach within the notice
+period.
+
+5. LIABILITY AND INDEMNIFICATION
+
+CLIENT'S TOTAL LIABILITY TO SERVICE PROVIDER UNDER THIS AGREEMENT, INCLUDING FOR ANY
+BREACH, NEGLIGENCE, OR TORTIOUS ACT, SHALL BE UNLIMITED. SERVICE PROVIDER'S TOTAL
+LIABILITY TO CLIENT SHALL NOT EXCEED THE LESSER OF $500 OR THE FEES PAID IN THE THIRTY
+(30) DAYS PRECEDING THE CLAIM. CLIENT SHALL INDEMNIFY, DEFEND, AND HOLD HARMLESS
+SERVICE PROVIDER AND ITS OFFICERS, DIRECTORS, AND EMPLOYEES FROM AND AGAINST ANY AND
+ALL CLAIMS, DAMAGES, LOSSES, AND EXPENSES (INCLUDING ATTORNEYS' FEES) ARISING OUT OF
+OR RELATED TO CLIENT'S USE OF THE SERVICES, WHETHER OR NOT CAUSED BY SERVICE PROVIDER'S
+OWN NEGLIGENCE OR WILLFUL MISCONDUCT.
+
+6. CONFIDENTIALITY
+
+Service Provider shall use reasonable efforts to protect Client's confidential
+information. This obligation shall not apply where Service Provider determines, in
+its sole judgment, that disclosure is necessary or convenient for the conduct of its
+business or the performance of services under this Agreement.
+
+7. AUTO-RENEWAL AND PRICE ESCALATION
+
+Upon each automatic renewal of this Agreement, Service Provider may increase fees
+by any amount it deems appropriate, with notification provided in the invoice for the
+renewal period. Client's continued use of any services following the renewal date shall
+constitute acceptance of the new fees. There is no opt-out or price-freeze mechanism
+for renewal periods.
+
+8. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with the laws of the
+State of Delaware, without regard to its conflict of law principles. Any dispute shall
+be resolved exclusively through binding arbitration in San Francisco, California, at
+Service Provider's election, with Client bearing all arbitration costs.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first
+written above.
+
+Apex Solutions Inc.                    GlobalTech Enterprises Ltd.
+By: ___________________________        By: ___________________________
+Name: Sarah Mitchell                   Name: James Thornton
+Title: Chief Executive Officer         Title: Chief Operating Officer
+Date: January 15, 2025                 Date: January 15, 2025
